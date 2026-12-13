@@ -1,3 +1,5 @@
+![MK-ChequeCraft — project banner](assets/banner.svg)
+
 # MK ChequeCraft
 
 **Privacy-First Cheque & Financial Printing**
